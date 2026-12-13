@@ -39,6 +39,9 @@ Last updated: 2026-11-21. Current version: 1.0 (first released November 21, 2026
 - [IRS mileage rates for 2026](https://heymile.app/irs-mileage-rate/): 72.5 cents a mile for business drives Jan 1–Jun 30, 2026 and 76 cents from Jul 1, 2026 (Announcement 2026-11); medical, moving and charity rates; standard rate vs actual expenses
 - [What a mileage log should include](https://heymile.app/mileage-log-requirements/): what IRS Publication 463 asks for (date, destination, business purpose, miles, total miles for the year, kept at or near the time), how long to keep it, and a free template
 - [Mileage tracking on CarPlay](https://heymile.app/carplay-mileage-tracker/): how HeyMile's CarPlay screen works and how to set it up
+- [Mileage tracking guide for real estate agents](https://heymile.app/real-estate-agent-mileage-guide/): which drives agents log as business, where commuting ends under IRS Publication 463, what each entry should say (with a sample day), and how to organize a year of records
+- [Automatic vs. manual mileage tracking on iPhone](https://heymile.app/automatic-vs-manual-mileage-tracking/): how trip detection works on iOS, battery, CarPlay, privacy and data storage, accuracy, and where HeyMile fits
+- [What a business mileage report should include](https://heymile.app/business-mileage-report/): trip details, summary totals, odometer readings, supporting records, PDF vs spreadsheet, reimbursement, and how HeyMile builds its reports
 - [Mileage log template (CSV)](https://heymile.app/mileage-log-template.csv)
 
 ## HeyMile for each kind of work
@@ -272,6 +275,319 @@ A: No. When a drive ends, you only tap Business or Personal. The purpose of a bu
 
 Q: How do I get the question on my car’s screen after I park?
 A: Turn on Show in CarPlay in the iPhone’s Settings, under Notifications, then HeyMile.
+
+## Guide: The complete mileage tracking guide for real estate agents
+Page: https://heymile.app/real-estate-agent-mileage-guide/
+
+Checked against irs.gov on December 13, 2026. Based on the edition of Publication 463 for 2025 returns. This page summarizes what the linked IRS sources say. It doesn’t tell you what to deduct or how to file: for that, read the source or ask a tax professional. HeyMile is not affiliated with or endorsed by the IRS.
+
+Showings, listing appointments, open houses, inspections, closings: few self-employed people drive as much as agents do. This guide covers what the IRS publishes about commuting and driving between work locations, what each log entry should record, and how to keep a year of records in order, with a link to the source at every rule.
+
+### First, how you’re paid
+
+IRS Publication 15-A (https://www.irs.gov/publications/p15a) says licensed real estate agents are treated as self-employed for all federal tax purposes when substantially all of their pay is tied to sales rather than hours worked, and they work under a written contract saying they won’t be treated as employees.
+
+For employees, IRS Topic 510 (https://www.irs.gov/taxtopics/tc510) says most can’t deduct unreimbursed car expenses. A mileage log can still matter to an employee whose brokerage reimburses mileage. Your contract and a tax professional can tell you which rules apply to you.
+
+### Drives agents commonly record
+
+Whether a given drive is deductible depends on the Publication 463 (https://www.irs.gov/publications/p463) rules in the next section. These are the trips agents typically log with a purpose, so the record is there either way:
+  
+     - Showings with buyers, and previews of homes before showing them.
+     - Listing appointments and listing presentations.
+     - Open houses, including setup, signs and pickup afterward.
+     - Placing or removing yard signs and lockboxes.
+     - Inspections, appraisals and final walkthroughs.
+     - Closings at the title company or the attorney’s office.
+     - Delivering documents, keys or an earnest money check.
+     - Meeting a photographer, stager or contractor at a listing.
+
+### What the IRS says about commuting
+
+IRS Publication 463 (https://www.irs.gov/publications/p463), chapter 4, says: “You can’t deduct commuting expenses no matter how far your home is from your regular place of work.” It then describes several situations. In its words or close to them:
+  
+     - Two places of work in one day. Publication 463 (https://www.irs.gov/publications/p463) says that if you work at two places in one day, “you can deduct the expense of getting from one workplace to the other,” and that if for a personal reason you don’t go directly, you can’t deduct more than going directly would have cost.
+     - A regular work location away from home. Publication 463 (https://www.irs.gov/publications/p463) says that if you have one or more regular work locations away from home, you can deduct daily round-trip transportation between home and a temporary work location in the same business, “regardless of distance.”
+     - Your home is your principal place of business. Publication 463 (https://www.irs.gov/publications/p463) says you can deduct daily transportation between home and another work location in the same business, regardless of distance. What makes a home office the principal place of business is explained in IRS Publication 587 (https://www.irs.gov/publications/p587).
+     - No regular place of work. Publication 463 (https://www.irs.gov/publications/p463) says you can’t deduct daily transportation between home and temporary work sites within your metropolitan area; it describes when sites outside that area differ.
+  
+  Publication 463 (https://www.irs.gov/publications/p463) defines a temporary work location as “a place where your work assignment is realistically expected to last (and does in fact last) one year or less.”
+
+How these rules apply to your own office, listings and schedule is a question for a tax professional. A log helps either way when every trip shows where it started, where it ended and why.
+
+### One day in a log
+
+An agent who works from the brokerage, with a listing appointment, two showings and a closing, might record the day like this:
+
+    An example of entries, not a ruling on which drives are deductible. Names and addresses are made up.
+    Start | From → to | Purpose | Miles | Recorded as
+
+      8:40 am | Home → brokerage office |  | 6.2 | Commute
+
+      9:30 am | Office → 412 Elm St | Listing appointment, Garcia | 4.8 | Business
+
+      11:15 am | 412 Elm St → 1180 Oak Ridge Dr | Showing, Lopez buyers | 7.3 | Business
+
+      12:05 pm | 1180 Oak Ridge Dr → 2205 Palm Blvd | Showing, Lopez buyers | 2.1 | Business
+
+      12:50 pm | 2205 Palm Blvd → title company, 900 Main St | Closing, Patel sale of 77 Bay Ct | 5.6 | Business
+
+      2:40 pm | Title company → office | Drop off closing file | 3.0 | Business
+
+      5:30 pm | Office → home |  | 6.2 | Commute
+
+  Three record-keeping habits make a day like this complete and easy to check:
+  
+     - Name the activity and the client or property. “Showing, Lopez buyers” still means something months later; “business” or “meeting” doesn’t. Initials or a file number work if you’d rather not write names.
+     - Make each destination visible. Publication 463 (https://www.irs.gov/publications/p463) asks for the business destination. It also allows one record for several uses that are part of a single use, such as a round trip or uninterrupted business use. Separate entries are simply the clearest way to show each stop.
+     - Keep commutes in the log, labeled. Schedule C, Part IV (https://www.irs.gov/pub/irs-pdf/f1040sc.pdf) asks how many miles you drove for business, for commuting and for other purposes, so a log that keeps them apart has those numbers ready.
+
+### What every entry needs
+
+Publication 463 (https://www.irs.gov/publications/p463), chapter 5, asks your records to show the date of each business use, the business destination, the business purpose and the mileage of each business use, plus the total miles you drove the car in the year. More on what a mileage log needs (/mileage-log-requirements/).
+
+On timing, Publication 463 (https://www.irs.gov/publications/p463) says a record made at or near the time has more value than one prepared later, and that a log kept weekly that accounts for the week’s use counts as timely.
+
+Publication 463 (https://www.irs.gov/publications/p463) also allows a full record for only part of the year, but says: “You must demonstrate by other evidence that the periods for which an adequate record is kept are representative of the use throughout the tax year.”
+
+### Keeping a year of records in order
+
+- Every week (general practice): fill in any missing purposes while the appointments are fresh.
+     - Every month (general practice): save that month’s report and compare it with your calendar or showing confirmations. Publication 463 (https://www.irs.gov/publications/p463) says you don’t have to repeat in your log what a receipt shows, as long as your records and receipts complement each other in an orderly manner.
+     - Parking and tolls: Publication 463 (https://www.irs.gov/publications/p463) says business-related parking fees and tolls can be deducted in addition to the standard mileage rate, and that parking at your place of work is a nondeductible commuting expense. Keep the receipts.
+     - Odometer readings (general practice): noting the reading at the start and end of the year, or photographing the dashboard, is one way to show the total miles Publication 463 (https://www.irs.gov/publications/p463) asks for. Service invoices often print the odometer too. If you change cars, note the old car’s last reading and the new car’s first.
+     - Reimbursed drives (general practice): if a brokerage or client pays you back for some drives, mark them, so a tax professional can see which ones they are.
+     - How long: Publication 463 (https://www.irs.gov/publications/p463) says to keep records generally for 3 years from the date you file the return that claims the deduction, and that a return filed early is considered filed on the due date.
+
+### How automatic tracking works
+
+An automatic tracker on an iPhone notices that you’ve started driving, records the route while you drive, and closes the trip when you park. It saves the date, the start time, both addresses and the miles as they happen, which is the part people tend to forget to write down.
+
+It can’t know why you drove. Business or personal, and the purpose, still come from you, which is why a good tracker asks right after you park. It can also log rides you didn’t drive, such as a trip in a client’s car, which you then mark personal or delete. Battery, privacy and the other trade-offs are in automatic vs. manual tracking (/automatic-vs-manual-mileage-tracking/).
+
+### Where HeyMile fits
+
+HeyMile is an iPhone app built around a day like the one above. It notices each drive on its own; when you park, the Lock Screen, the widget or your car’s CarPlay screen asks Business or Personal, and a business drive gets its purpose and, if you like, the client’s name. Monthly and yearly reports, as a PDF or a spreadsheet, list each trip’s date, route, purpose and miles with your odometer readings, and Record check points out trips missing a start, a destination or a purpose.
+
+HeyMile has no separate commuting type, so its reports don’t total commuting miles on their own line, the number Schedule C, Part IV (https://www.irs.gov/pub/irs-pdf/f1040sc.pdf) asks for. HeyMile keeps the record; it doesn’t decide what is deductible. More on HeyMile for real estate agents (/for/real-estate-agents/).
+
+Q: Can real estate agents deduct mileage to showings?
+A: This page doesn’t answer that for you. IRS Publication 15-A (https://www.irs.gov/publications/p15a) says licensed agents paid by sales under a written contract are treated as self-employed; Publication 463 (https://www.irs.gov/publications/p463) explains when transportation between work locations is deductible; and IRS Topic 510 (https://www.irs.gov/taxtopics/tc510) says most employees can’t deduct unreimbursed car expenses. A tax professional can apply them to you.
+
+Q: Is driving from home to my brokerage office deductible?
+A: Publication 463 (https://www.irs.gov/publications/p463) says: “You can’t deduct commuting expenses no matter how far your home is from your regular place of work.” It describes different rules when your home is your principal place of business.
+
+Q: Do I need to log each showing separately?
+A: Publication 463 (https://www.irs.gov/publications/p463) asks for the business destination, and allows one record for a round trip or uninterrupted business use. Separate entries are the clearest way to show each destination.
+
+Q: Can I estimate my mileage at the end of the year?
+A: Publication 463 (https://www.irs.gov/publications/p463) says a timely kept record “has more value than a statement prepared later when there is generally a lack of accurate recall,” and that a weekly log counts as timely.
+
+## Guide: Automatic vs. manual mileage tracking: what’s better for iPhone users?
+Page: https://heymile.app/automatic-vs-manual-mileage-tracking/
+
+Checked against irs.gov on December 13, 2026. Based on the edition of Publication 463 for 2025 returns. This page summarizes what the linked IRS sources say. It doesn’t tell you what to deduct or how to file: for that, read the source or ask a tax professional. HeyMile is not affiliated with or endorsed by the IRS.
+
+IRS Publication 463 (https://www.irs.gov/publications/p463) accepts written records, including ones kept on a computer, and doesn’t name a method. The difference between tracking automatically and by hand is how much you have to remember, what it costs your battery, and who holds your location history. Here is how each works on an iPhone.
+
+### The short answer
+
+Automatic tracking suits people with many short or irregular drives: agents, home care workers, contractors, delivery drivers. Manual logging suits a few predictable drives a week, or anyone who’d rather no app had their location. Plenty of people use both: automatic for daily driving, manual to add a drive that was missed.
+
+Either way, Publication 463 (https://www.irs.gov/publications/p463) lists what the record should show: the date, business destination, business purpose and miles of each business use, and the total miles for the year, kept at or near the time.
+
+### How manual tracking works
+
+There are three common ways to log by hand:
+  
+     - Odometer readings at the start and end of each business drive. The most faithful to the route you actually drove, and the easiest to forget.
+     - Map-measured distance: look up the route in a maps app and log its miles. Quick, but the suggested route can differ from the one you drove, around a closure or with an extra stop.
+     - A paper log in the glove box, or a spreadsheet updated at the end of the day. Publication 463 (https://www.irs.gov/publications/p463) lists an account book, diary, log or trip sheets, and says a record prepared on a computer is considered an adequate record.
+  
+  The strengths are real: no location permission, no battery cost, complete control over what is written. The weakness is the drive that never gets written down, and it’s usually a short one.
+
+An example of the scale: forgetting two 3-mile drives three days a week is 18 miles a week, or about 450 miles from July through December. The IRS standard mileage rates (https://www.irs.gov/tax-professionals/standard-mileage-rates) page lists 76 cents a mile for business use from July 1, 2026, so that’s about $342 of mileage, at that rate, missing from the record. Whether any of it would be deductible depends on your situation.
+
+### How automatic tracking works on an iPhone
+
+iOS doesn’t let an app run GPS all day in the background, and a tracker that tried would empty the battery. Instead, an automatic tracker needs location access set to Always, and works in stages:
+  
+     - Between drives, it relies on low-power signals from iOS that the phone has moved, which wake the app after it has gone some distance.
+     - When the movement looks like driving, it turns on precise GPS and records the route.
+     - To tell when you’ve parked, it watches for the phone to stop, and many apps also ask the iPhone’s motion sensors whether you’re now walking.
+  
+  Because iOS wakes the app only after some movement, detection starts a little after you pull away. A well-built tracker measures the drive from where the phone last sat still, so the first few hundred yards aren’t lost. Another fix is to start the drive when your iPhone connects to your car over CarPlay or Bluetooth, using an automation in Apple’s Shortcuts app.
+
+Automatic trackers also make the opposite mistake: a ride in someone else’s car, a bus or a taxi can look like a drive. You mark those personal or delete them.
+
+### Battery
+
+GPS is the expensive part. A tracker that keeps it off between drives and on only while you drive costs battery in proportion to your driving time, not your whole day. If your phone charges in the car, or runs CarPlay, that cost hardly matters.
+
+To check any tracker, open Settings, then Battery, after a week of normal use. An app with high usage on days you barely drove is using GPS when it doesn’t need to.
+
+### CarPlay
+
+CarPlay doesn’t track mileage by itself: it shows apps from your iPhone on the car’s screen. For a mileage app it helps in two ways. The car connecting is a reliable signal that a drive has started, and the car’s screen is a good place to answer “business or personal?” once you’ve parked, before you walk away.
+
+Nothing in the car should ask you to type. A purpose or a note belongs on the phone, after you stop.
+
+### Privacy and data storage
+
+An automatic tracker records where you go all day, personal drives included. Before giving an app Always access, it’s worth asking:
+  
+     - Does it require an account? An account means your trips are tied to an email address on someone’s server.
+     - Where are trips stored: only on your phone, in your own iCloud, or on the company’s servers?
+     - Does the app include advertising or analytics from other companies? The App Privacy section of its App Store page lists what it collects and whether that data is used to track you.
+     - Can you export everything, and delete everything, yourself?
+     - If an employer provides the app, can the employer see your personal drives?
+  
+  A manual log keeps all of this in your hands, though a spreadsheet in a shared folder is data too.
+
+### Accuracy
+
+GPS distance and your odometer rarely agree to the tenth of a mile, and small differences are normal. A missing trip changes the record far more than a rounding difference.
+
+Whichever method you use, comparing the log with your odometer once a year is a simple check. If the odometer shows 18,400 miles driven and the log, business and personal together, adds up to 12,000, then 6,400 miles never made it into the log. Publication 463 (https://www.irs.gov/publications/p463) asks for the total miles for the year, so that gap is worth finding.
+
+### Side by side
+
+Automatic and manual mileage tracking compared
+     | Automatic | Manual
+
+      Effort per drive | One tap after you park, plus the purpose | Write down the date, places, purpose and miles
+
+      Missed drives | Rare once set up; check the start of short drives | The most common gap, especially short drives
+
+      Battery | GPS during drives; low-power signals between them | None
+
+      Location permission | Always | None
+
+      Who holds the data | Depends on the app: check its privacy policy | You
+
+      Business purpose | You add it | You add it
+
+### Where HeyMile fits
+
+HeyMile is automatic first, with manual logging built in. With location set to Always and tracking turned on, it relies on low-power signals from iOS between drives and runs precise GPS only while a drive is being recorded. During a drive it can ask the iPhone whether you’re walking, to close the drive once you leave the car; tracking works without that permission too. Drives shorter than 0.2 miles or one minute are dropped as parking-lot moves. An optional Shortcuts automation starts each drive when your car connects, and a Drive control starts or ends one by hand.
+
+For anything it missed, say or type the drive, such as “From the office to 412 Elm St”: HeyMile finds the places in Apple Maps, measures the miles and asks you to confirm. Trips can also be added by hand in the Trips tab.
+
+HeyMile has no account, ads or analytics. Your trips stay on your iPhone and in your own iCloud, and the developer never sees them. It isn’t the right tool if you need a team or fleet dashboard, use Android, or want trips stored on a company server.
+
+Q: Does automatic mileage tracking drain an iPhone’s battery?
+A: It depends on how the app uses GPS. An app that keeps GPS off between drives and on only while you drive uses battery in proportion to your driving time. Settings, then Battery, shows how much each app uses.
+
+Q: Does the IRS accept a manual mileage log?
+A: Publication 463 (https://www.irs.gov/publications/p463) lists an account book, diary, log, statement of expense or trip sheets as ways to keep records, and says a record prepared on a computer is considered an adequate record. It describes what the record should show and when to make it.
+
+Q: Why does my tracker miss the start of a drive?
+A: iOS wakes a tracking app only after the phone has moved some distance. Good apps measure from where the phone last sat still; starting the drive when the car connects avoids the gap entirely.
+
+Q: Do I need CarPlay for automatic tracking?
+A: No. Automatic tracking runs on the iPhone. CarPlay adds a screen in the car for answering business or personal once you’ve parked.
+
+## Guide: What should a business mileage report include?
+Page: https://heymile.app/business-mileage-report/
+
+Checked against irs.gov on December 13, 2026. Based on the edition of Publication 463 for 2025 returns. This page summarizes what the linked IRS sources say. It doesn’t tell you what to deduct or how to file: for that, read the source or ask a tax professional. HeyMile is not affiliated with or endorsed by the IRS.
+
+A mileage log is the record you keep as you drive. A mileage report is what you hand over: to a tax professional, to a client you bill, or to an employer that pays you back. Here is what IRS Publication 463 (https://www.irs.gov/publications/p463) lists for the record, what reports usually add, and when a PDF or a spreadsheet works better.
+
+### Log or report
+
+The log is trip by trip, written as you go. Publication 463 (https://www.irs.gov/publications/p463) says a record made at or near the time of the expense has more value than one prepared later, and that a timely kept record “has more value than a statement prepared later when there is generally a lack of accurate recall.”
+
+The report is that log for a period, a month or a year, with the totals and context someone else needs to use it.
+
+### What each trip line should show
+
+Each detail, where it comes from, and an example
+    Detail | Where it comes from | Example
+
+      Date | Publication 463 (https://www.irs.gov/publications/p463) asks for the date of each business use. | 2026-10-14
+
+      Destination | Publication 463 (https://www.irs.gov/publications/p463) asks for the business destination. | 412 Elm St
+
+      Starting point | Not on Publication 463 (https://www.irs.gov/publications/p463)’s list. Common practice: it makes the miles checkable and shows where each drive began. | Office, 120 Center St
+
+      Business purpose | Publication 463 (https://www.irs.gov/publications/p463) asks for it, and says a written explanation isn’t needed when the purpose is clear from the surrounding circumstances. | Listing appointment, Garcia
+
+      Miles | Publication 463 (https://www.irs.gov/publications/p463) asks for the mileage of each business use. | 4.8
+
+      Type | Common practice. The IRS standard mileage rates (https://www.irs.gov/tax-professionals/standard-mileage-rates) page lists different rates for business, medical and charity use. | Business
+
+  Reports often add the start time, the client or project, and a short note. Publication 463 (https://www.irs.gov/publications/p463) doesn’t ask for the details of personal drives, but it does ask for the total miles you drove in the year, so reports usually account for personal miles at least as a total.
+
+### The summary
+
+Below the trips, reports commonly total them up:
+  
+     - The period covered.
+     - Miles by type: business, plus medical or charity if they’re recorded.
+     - The number of trips.
+     - Odometer readings at the start and end of the period, each with the date it was read; one set per car if the car changed.
+     - For a full year: total miles driven, the figure Publication 463 (https://www.irs.gov/publications/p463) asks for, and the share that was business.
+     - If it shows a dollar figure, the rate used, labeled as an estimate.
+     - The date the report was made.
+  
+  An example of the arithmetic: the odometer read 41,208 on January 2 and 59,612 on December 31, so the car went 18,404 miles. The log has 11,250 business miles, which is 61.1% business use.
+
+Two IRS sources use numbers like these. IRS Topic 510 (https://www.irs.gov/taxtopics/tc510) says that under the actual expense method you divide your expenses based on the miles driven for each purpose. Schedule C, Part IV (https://www.irs.gov/pub/irs-pdf/f1040sc.pdf) asks, if you complete it, for the miles you drove for business, for commuting and for other purposes, whether you have evidence to support the deduction, and whether that evidence is written.
+
+### Supporting records to keep with it
+
+- Appointment records that match the trips: calendar entries, showing confirmations, work orders, invoices.
+     - Parking and toll receipts. Publication 463 (https://www.irs.gov/publications/p463) says business-related parking fees and tolls can be deducted in addition to the standard mileage rate, and that parking at your place of work is a nondeductible commuting expense.
+     - Service and repair invoices, which usually print the odometer reading.
+     - Car expense records, if actual expenses are used: IRS Topic 510 (https://www.irs.gov/taxtopics/tc510) lists gas, oil, repairs, tires, insurance, registration fees, licenses, and depreciation or lease payments.
+  
+  Publication 463 (https://www.irs.gov/publications/p463) says you don’t have to repeat in your record what a receipt shows, as long as your records and receipts complement each other in an orderly manner. It says to keep records generally for 3 years from the date you file the return that claims the deduction.
+
+### PDF or spreadsheet
+
+A PDF reads the same on any device and prints cleanly. It’s the version to file away, hand to a tax professional, or attach to an invoice or a reimbursement request.
+
+A spreadsheet, usually a CSV file, opens in Numbers, Excel or Google Sheets. It’s the version to sort, filter, total by client or import into bookkeeping software. Dates written as 2026-10-14 sort correctly. Because a spreadsheet is easy to change, keep the original you exported.
+
+When in doubt, send both and ask which one they’d rather use.
+
+### Reports for reimbursement
+
+If an employer reimburses you under an accountable plan, Publication 463 (https://www.irs.gov/publications/p463) treats accounting for expenses “within 60 days after they were paid or incurred” as within a reasonable period of time. The employer may also have its own form.
+
+For clients, Publication 463 (https://www.irs.gov/publications/p463) has a separate section, “Rules for Independent Contractors and Clients,” on giving a client an adequate accounting of expenses. A report that lists each trip’s date, destination and purpose lets the client match every line to their job.
+
+### Common gaps in a mileage record
+
+Each of these leaves out something Publication 463 (https://www.irs.gov/publications/p463) lists:
+  
+     - Purposes like “business”, “meeting” or “client”, which don’t say what the business purpose was.
+     - Trips without a destination.
+     - No total miles for the year, or business miles that add up to more than the car was driven.
+     - Entries written long after the drives instead of at or near the time.
+
+### How HeyMile makes its reports
+
+In HeyMile’s Reports tab, choose this month, last month, any month, this year, last year or a custom range, then tap Share PDF report or Share spreadsheet (CSV).
+
+The PDF is titled “Mileage log” with the period, and lists each trip’s date, route (from and to), business purpose with the client’s name, type and miles. Below the trips it totals miles by type, counts the trips, and prints your odometer readings with the date of each, one line per car if you switched. A whole-year report adds the total miles driven and the business share. An estimated deduction uses the IRS rate for the day each trip was driven, labeled as an estimate, and the report notes any trips missing a destination or a purpose. Every page shows the date it was made.
+
+The spreadsheet has the columns Date, Time, From, To, Business purpose, Client, Type and Miles, followed by the same summary lines. The time is filled in for drives HeyMile recorded automatically.
+
+Before you export, Record check lists trips missing a start, a destination or a purpose, so you can fix them first. HeyMile has no separate commuting type, so commuting miles aren’t totaled on their own line. Reports are made on your iPhone, in English, and go only where you share them. HeyMile is a record-keeping tool, not tax advice.
+
+Q: What does the IRS ask a mileage record to show?
+A: Publication 463 (https://www.irs.gov/publications/p463) lists the date, the business destination, the business purpose and the mileage of each business use, plus the total miles for the year. Starting points and odometer readings are common additions that make those details easier to check.
+
+Q: Do personal trips need to be in a mileage report?
+A: Publication 463 (https://www.irs.gov/publications/p463) doesn’t ask for the details of personal drives, but it does ask for the total miles driven in the year. Reports usually show personal miles as a total, or the odometer readings that give it.
+
+Q: Should I send a PDF or a spreadsheet?
+A: Both, if you can: the PDF as the fixed record, the spreadsheet to sort and total. Ask the person receiving it which they prefer.
+
+Q: How often should I make a mileage report?
+A: For employer reimbursement under an accountable plan, Publication 463 (https://www.irs.gov/publications/p463) treats accounting within 60 days as a reasonable period, which a monthly report fits. For the year, Publication 463 (https://www.irs.gov/publications/p463) asks for records kept at or near the time and the year’s total miles; a yearly report is a convenient way to hand those over.
 
 ## Rideshare drivers
 Page: https://heymile.app/for/rideshare-drivers/

@@ -39,6 +39,9 @@ Last updated: 2026-11-21. Current version: 1.0 (first released November 21, 2026
 - [IRS mileage rates for 2026](https://heymile.app/irs-mileage-rate/): 72.5 cents a mile for business drives Jan 1–Jun 30, 2026 and 76 cents from Jul 1, 2026 (Announcement 2026-11); medical, moving and charity rates; standard rate vs actual expenses
 - [What a mileage log should include](https://heymile.app/mileage-log-requirements/): what IRS Publication 463 asks for (date, destination, business purpose, miles, total miles for the year, kept at or near the time), how long to keep it, and a free template
 - [Mileage tracking on CarPlay](https://heymile.app/carplay-mileage-tracker/): how HeyMile's CarPlay screen works and how to set it up
+- [Mileage tracking guide for real estate agents](https://heymile.app/real-estate-agent-mileage-guide/): which drives agents log as business, where commuting ends under IRS Publication 463, what each entry should say (with a sample day), and how to organize a year of records
+- [Automatic vs. manual mileage tracking on iPhone](https://heymile.app/automatic-vs-manual-mileage-tracking/): how trip detection works on iOS, battery, CarPlay, privacy and data storage, accuracy, and where HeyMile fits
+- [What a business mileage report should include](https://heymile.app/business-mileage-report/): trip details, summary totals, odometer readings, supporting records, PDF vs spreadsheet, reimbursement, and how HeyMile builds its reports
 - [Mileage log template (CSV)](https://heymile.app/mileage-log-template.csv)
 
 ## HeyMile for each kind of work
