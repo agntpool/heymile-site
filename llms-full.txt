@@ -42,6 +42,7 @@ Last updated: 2026-11-21. Current version: 1.0 (first released November 21, 2026
 - [Mileage tracking guide for real estate agents](https://heymile.app/real-estate-agent-mileage-guide/): which drives agents log as business, where commuting ends under IRS Publication 463, what each entry should say (with a sample day), and how to organize a year of records
 - [Automatic vs. manual mileage tracking on iPhone](https://heymile.app/automatic-vs-manual-mileage-tracking/): how trip detection works on iOS, battery, CarPlay, privacy and data storage, accuracy, and where HeyMile fits
 - [What a business mileage report should include](https://heymile.app/business-mileage-report/): trip details, summary totals, odometer readings, supporting records, PDF vs spreadsheet, reimbursement, and how HeyMile builds its reports
+- [How much does a mileage tracker cost?](https://heymile.app/mileage-tracker-cost/): what usually sets a tracker's price (free tiers and ads, monthly or yearly, accounts and servers, team features, expenses and receipts), questions to ask before paying, what HeyMile's $0.99 a month includes, and what HeyMile doesn't do
 - [Mileage log template (CSV)](https://heymile.app/mileage-log-template.csv)
 
 ## HeyMile for each kind of work
@@ -66,6 +67,7 @@ Last updated: 2026-11-21. Current version: 1.0 (first released November 21, 2026
 - [Para quién es HeyMile](https://heymile.app/es/para/)
 - [Tarifa de millaje del IRS 2026](https://heymile.app/es/tarifa-de-millaje-irs/)
 - [Qué pide el IRS en un registro de millas](https://heymile.app/es/registro-de-millas-para-impuestos/)
+- [Cuánto cuesta una app para registrar millas](https://heymile.app/es/cuanto-cuesta-un-registro-de-millas/)
 - [Conductores de rideshare](https://heymile.app/es/para/conductores-de-rideshare/)
 - [Repartidores](https://heymile.app/es/para/repartidores/)
 - [Contratistas y oficios](https://heymile.app/es/para/contratistas/)
@@ -588,6 +590,74 @@ A: Both, if you can: the PDF as the fixed record, the spreadsheet to sort and to
 
 Q: How often should I make a mileage report?
 A: For employer reimbursement under an accountable plan, Publication 463 (https://www.irs.gov/publications/p463) treats accounting within 60 days as a reasonable period, which a monthly report fits. For the year, Publication 463 (https://www.irs.gov/publications/p463) asks for records kept at or near the time and the year’s total miles; a yearly report is a convenient way to hand those over.
+
+## Guide: How much does a mileage tracker cost?
+Page: https://heymile.app/mileage-tracker-cost/
+
+Mileage apps are priced in very different ways: free with limits, monthly or yearly subscriptions, plans for whole teams. Here is what usually sets the price, what to ask before you pay, and exactly what HeyMile’s $0.99 a month includes and leaves out.
+
+### What usually sets the price
+
+- Free with limits or ads. A free version may cap the number of trips a month, hold back reports, or show ads. Ads usually come with code from advertising companies; the App Privacy section of an app’s App Store page lists what it collects.
+     - Monthly or yearly. A yearly plan is paid up front, often at a lower cost per month. A monthly plan costs more per month but can be stopped sooner.
+     - Accounts and servers. Apps that keep your trips on their own servers, with a sign-in and a web dashboard, pay to run those servers. Your location history then lives with that company too.
+     - Team and employer features. Dashboards for managers, approvals and reimbursement workflows are usually priced per driver.
+     - Expenses and receipts. Some trackers are broader bookkeeping tools that also handle receipts, expenses and invoices. That’s useful if you need it, and part of the price either way.
+     - More devices. Android, iPad and web versions each take work to build and maintain.
+
+### Questions to ask before you pay
+
+- Is there a free trial, and what happens when it ends?
+     - Is there a limit on trips or reports?
+     - Can you export everything, as a PDF and as a spreadsheet?
+     - What happens to your records if you stop paying?
+     - Do you need an account, and where are your trips stored?
+     - How do you cancel? For subscriptions bought in the App Store, Apple explains it in Cancel a subscription from Apple (https://support.apple.com/en-us/118428).
+
+### Putting the price in context
+
+A year of HeyMile costs $11.88 at $0.99 a month, or $10.89 in the first year for a new subscriber, because the first month is free. Apple may add sales tax depending on where you live.
+
+For scale, the IRS standard mileage rates (https://www.irs.gov/tax-professionals/standard-mileage-rates) page lists 76 cents a mile for business use from July 1, 2026. That is a rate used to figure a deduction, not money saved, and whether your driving qualifies depends on your situation; IRS Publication 463 (https://www.irs.gov/publications/p463) explains the rules.
+
+### What $0.99 a month includes
+
+HeyMile has one plan. Everything below is in it:
+  
+     - Automatic tracking. Drives are detected and logged even when the app is closed, once location access is set to Always and tracking is on.
+     - Business or Personal in one tap when a drive ends: on the Lock Screen, in the Home Screen widget, or on your car’s CarPlay screen. A business drive then gets its purpose, and a client’s name if you like.
+     - A Drive control for Control Center, the Lock Screen or the Action button, to start or end a drive by hand.
+     - Voice or typing. Say a missed drive, such as “From the office to 412 Elm St”, and HeyMile measures it with Apple Maps and asks you to confirm. Ask questions like “How many miles this month?”
+     - Reports as a PDF or a spreadsheet, for a month, a year or a custom range, with your odometer readings. Record check lists trips missing a start, a destination or a purpose.
+     - A map of every trip.
+     - Your data, yours. Trips stay on your iPhone and in your own iCloud. No account, no ads, no analytics.
+     - English and Spanish throughout the app.
+
+### What HeyMile doesn’t do
+
+- iPhone only, with iOS 26 or later. There is no Android, iPad, Mac or web version.
+     - No receipts or expenses. HeyMile records miles, not gas, parking or tolls. IRS Publication 463 (https://www.irs.gov/publications/p463) treats business parking fees and tolls separately from the standard mileage rate, so those receipts are kept elsewhere.
+     - No team or employer accounts. Each driver keeps their own log on their own iPhone. There is no manager dashboard.
+     - No connection to gig or delivery apps. HeyMile logs the drives your iPhone detects; it doesn’t read other apps.
+     - No Family Sharing. Each person subscribes on their own Apple Account.
+
+### Free month, billing and cancelling
+
+New subscribers get the first month free. After that, HeyMile renews at $0.99 a month until you cancel, billed through your Apple Account. You cancel in your iPhone’s Settings, under your Apple Account’s subscriptions; Apple’s page Cancel a subscription from Apple (https://support.apple.com/en-us/118428) shows the steps.
+
+If you stop paying, HeyMile becomes read-only: your trips and reports stay, and you can still open them and export a PDF or a spreadsheet. Automatic tracking and adding new trips need the subscription.
+
+Q: Is there a free trial?
+A: Yes. The first month is free for new subscribers, then it’s $0.99 a month until you cancel.
+
+Q: Can I cancel any time?
+A: Yes. HeyMile is billed through your Apple Account, and you cancel there. Apple’s page Cancel a subscription from Apple (https://support.apple.com/en-us/118428) shows how.
+
+Q: What happens to my mileage log if I stop paying?
+A: It stays yours. You can still open your trips and reports and export them as a PDF or a spreadsheet. Automatic tracking and adding new trips stop.
+
+Q: Is there a yearly plan or a free version?
+A: No. There is one plan, $0.99 a month, with everything included and the first month free for new subscribers.
 
 ## Rideshare drivers
 Page: https://heymile.app/for/rideshare-drivers/

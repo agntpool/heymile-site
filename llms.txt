@@ -42,6 +42,7 @@ Last updated: 2026-11-21. Current version: 1.0 (first released November 21, 2026
 - [Mileage tracking guide for real estate agents](https://heymile.app/real-estate-agent-mileage-guide/): which drives agents log as business, where commuting ends under IRS Publication 463, what each entry should say (with a sample day), and how to organize a year of records
 - [Automatic vs. manual mileage tracking on iPhone](https://heymile.app/automatic-vs-manual-mileage-tracking/): how trip detection works on iOS, battery, CarPlay, privacy and data storage, accuracy, and where HeyMile fits
 - [What a business mileage report should include](https://heymile.app/business-mileage-report/): trip details, summary totals, odometer readings, supporting records, PDF vs spreadsheet, reimbursement, and how HeyMile builds its reports
+- [How much does a mileage tracker cost?](https://heymile.app/mileage-tracker-cost/): what usually sets a tracker's price (free tiers and ads, monthly or yearly, accounts and servers, team features, expenses and receipts), questions to ask before paying, what HeyMile's $0.99 a month includes, and what HeyMile doesn't do
 - [Mileage log template (CSV)](https://heymile.app/mileage-log-template.csv)
 
 ## HeyMile for each kind of work
@@ -66,6 +67,7 @@ Last updated: 2026-11-21. Current version: 1.0 (first released November 21, 2026
 - [Para quién es HeyMile](https://heymile.app/es/para/)
 - [Tarifa de millaje del IRS 2026](https://heymile.app/es/tarifa-de-millaje-irs/)
 - [Qué pide el IRS en un registro de millas](https://heymile.app/es/registro-de-millas-para-impuestos/)
+- [Cuánto cuesta una app para registrar millas](https://heymile.app/es/cuanto-cuesta-un-registro-de-millas/)
 - [Conductores de rideshare](https://heymile.app/es/para/conductores-de-rideshare/)
 - [Repartidores](https://heymile.app/es/para/repartidores/)
 - [Contratistas y oficios](https://heymile.app/es/para/contratistas/)
