@@ -632,11 +632,11 @@ HeyMile has one plan. Everything below is in it:
 
 ### What HeyMile doesn’t do
 
-- iPhone only, with iOS 26 or later. There is no Android, iPad, Mac or web version.
-     - No receipts or expenses. HeyMile records miles, not gas, parking or tolls. IRS Publication 463 (https://www.irs.gov/publications/p463) treats business parking fees and tolls separately from the standard mileage rate, so those receipts are kept elsewhere.
-     - No team or employer accounts. Each driver keeps their own log on their own iPhone. There is no manager dashboard.
-     - No connection to gig or delivery apps. HeyMile logs the drives your iPhone detects; it doesn’t read other apps.
-     - No Family Sharing. Each person subscribes on their own Apple Account.
+- Run on Android, iPad, Mac or the web. It needs an iPhone with iOS 26 or later.
+     - Track receipts or expenses. It records miles, not gas, parking or tolls. IRS Publication 463 (https://www.irs.gov/publications/p463) treats business parking fees and tolls separately from the standard mileage rate.
+     - Offer team or employer accounts. Each driver keeps their own log, and there’s no manager dashboard.
+     - Connect to gig or delivery apps. It logs the drives your iPhone detects.
+     - Work with Family Sharing. Each person subscribes with their own Apple Account.
 
 ### Free month, billing and cancelling
 
