@@ -598,12 +598,9 @@ Mileage apps are priced in very different ways: free with limits, monthly or yea
 
 ### What usually sets the price
 
-- Free with limits or ads. A free version may cap the number of trips a month, hold back reports, or show ads. Ads usually come with code from advertising companies; the App Privacy section of an app’s App Store page lists what it collects.
-     - Monthly or yearly. A yearly plan is paid up front, often at a lower cost per month. A monthly plan costs more per month but can be stopped sooner.
-     - Accounts and servers. Apps that keep your trips on their own servers, with a sign-in and a web dashboard, pay to run those servers. Your location history then lives with that company too.
-     - Team and employer features. Dashboards for managers, approvals and reimbursement workflows are usually priced per driver.
-     - Expenses and receipts. Some trackers are broader bookkeeping tools that also handle receipts, expenses and invoices. That’s useful if you need it, and part of the price either way.
-     - More devices. Android, iPad and web versions each take work to build and maintain.
+- Free versions often limit trips, hold back reports or show ads.
+     - Apps with sign-in accounts, web dashboards or team features cost more to run, and their prices reflect it.
+     - HeyMile has none of that. Your log stays on your iPhone and in your own iCloud.
 
 ### Questions to ask before you pay
 
